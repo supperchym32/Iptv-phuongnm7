@@ -1,3 +1,13 @@
 #EXTM3U
-#EXTINF:-1 group-title="S8 TV",15:30 18/12 PSS Sleman Sắp diễn ra BẮT ĐẦU SAU 06:02:37 Persijap Jepara HT 0 - 0 | 0 - 0 | 0 - 0 NGƯỜI NẶN A-League 15:40 18/12 Sydney FC Sắp diễn ra BẮT ĐẦU SAU 06:12:37 Perth Glory HT 0 - 0 | 0 - 0 | 0 - 0 NGƯỜI TRÂU V League 2 1
-https://media.lauthaitv.site/hls/865d8a94-ef84-43ad-81cd-664f33ed25a9/attempt-1/master.m3u8
+#EXTINF:-1 group-title="S8 TV",15:30 18/12 LIVE PSS Sleman
+https://media.lauthaitv.site/hls/b8cd8470-77d6-45ba-9bc8-083845abbae7/attempt-1/master.m3u8
+#EXTINF:-1 group-title="Gà Vàng 33 TV",22:00 18/12 SẮP DIỄN RA Romanian Super Liga Farul Constanta VS Arges 00:30 19/12 SẮP DIỄN RA German Bundesliga 2 Energie Cottbus VS Holstein Kiel 11:00 19/12 SẮP DIỄN RA Australia A-League Wellington Phoenix VS Auckland FC 15:40 19
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Gà Vàng 33 TV",21:25 18/12 SẮP DIỄN RA Kuwaiti Premier League Al Qadisiya SC VS Al-Sahel 02:30 19/12 SẮP DIỄN RA Bundesliga FC Bayern Munich VS SV Werder Bremen 18:00 19/12 SẮP DIỄN RA Vietnam National First Class League Thep Can Tho VS Huda Hue
+https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 group-title="Gà Vàng 33 TV",19:00 18/12 SẮP DIỄN RA Indonesian Super League Persita Tangerang VS Persebaya Surabaya 23:00 18/12 SẮP DIỄN RA Jordan Cup Al-Salt VS Al-Faisaly Amman 09:00 19/12 SẮP DIỄN RA United States Major League Soccer Vancouver Whitecaps VS
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Gà Vàng 33 TV",19:00 18/12 SẮP DIỄN RA Indonesian Championship Semen Padang VS PSGC Ciamis 00:00 19/12 SẮP DIỄN RA Turkish Super League Kasimpasa VS Fenerbahce 12:00 19/12 SẮP DIỄN RA Japanese J1 League Mito Hollyhock VS FC Tokyo 17:30 19/12 SẮP
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Gà Vàng 33 TV",20:00 18/12 SẮP DIỄN RA Jordan Cup Hay Al‑Amir Hasan VS Al-Ramtha SC 02:00 19/12 SẮP DIỄN RA Netherlands Eredivisie SC Telstar VS Willem II 14:00 19/12 SẮP DIỄN RA Japanese J1 League Kawasaki Frontale VS Kashiwa Reysol 20:00 19/12
+https://live2.zktsva.app/live/301263.m3u8
